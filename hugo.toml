@@ -1,4 +1,4 @@
-baseURL = 'https://simvad.github.io/'
+baseURL = 'https://simonvadsholt.dk/'
 languageCode = 'en-us'
 title = 'Simon Vadsholt'
 theme = 'gruvbox-minimal'
